@@ -1,0 +1,69 @@
+########################
+# Python / Virtualenv  #
+########################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+########################
+# Jupyter / Notebooks  #
+########################
+.ipynb_checkpoints/
+*.ipynb_backup
+
+########################
+# IDE / Editor Files   #
+########################
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+.DS_Store
+Thumbs.db
+
+########################
+# Logs / Outputs       #
+########################
+logs/
+tensorboard/
+runs/
+outputs/
+checkpoints/
+models/
+
+########################
+# Data                 #
+########################
+Project Data/
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+########################
+# ML Artifacts         #
+########################
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.ico
+*.webp
+*.svg
+*.eps
+*.pdf
