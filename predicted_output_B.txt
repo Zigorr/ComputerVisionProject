@@ -1,0 +1,10 @@
+[1/10] True: spring_rolls | Predicted: chicken_wings
+[2/10] True: lobster_roll_sandwich | Predicted: grilled_cheese_sandwich
+[3/10] True: lobster_roll_sandwich | Predicted: Unknown (Closest: hummus, Dist: 0.98)
+[4/10] True: creme_brulee | Predicted: clam_chowder
+[5/10] True: lobster_roll_sandwich | Predicted: club_sandwich
+[6/10] True: bruschetta | Predicted: huevos_rancheros
+[7/10] True: dumplings | Predicted: bibimbap
+[8/10] True: bruschetta | Predicted: guacamole
+[9/10] True: spring_rolls | Predicted: club_sandwich
+[10/10] True: crab_cakes | Predicted: tacos
