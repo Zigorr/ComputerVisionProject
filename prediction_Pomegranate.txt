@@ -1,0 +1,5 @@
+Image: Project Data/Fruit\Validation\Pomegranate\Images\55.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\56.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\57.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\58.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\59.jpg | Predicted: Pomegranate

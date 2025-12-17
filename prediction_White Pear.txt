@@ -1,0 +1,5 @@
+Image: Project Data/Fruit\Validation\White Pear\Images\35.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\36.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\37.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\38.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\39.jpg | Predicted: White Pear

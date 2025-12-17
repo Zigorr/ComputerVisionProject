@@ -1,0 +1,5 @@
+Image: Project Data/Fruit\Validation\Watermelon\Images\36.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\37.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\38.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\39.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\40.jpg | Predicted: Watermelon
