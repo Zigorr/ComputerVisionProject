@@ -1,0 +1,5 @@
+Image: Project Data/Fruit\Validation\Pineapple\Images\59.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\60.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\61.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\62.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\63.jpg | Predicted: Pineapple

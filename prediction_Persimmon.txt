@@ -1,0 +1,5 @@
+Image: Project Data/Fruit\Validation\Persimmon\Images\27.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\28.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\29.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\30.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\31.jpg | Predicted: Persimmon
