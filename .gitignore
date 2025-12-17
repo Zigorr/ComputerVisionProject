@@ -37,7 +37,6 @@ tensorboard/
 runs/
 outputs/
 checkpoints/
-models/
 
 ########################
 # Data                 #
@@ -52,8 +51,6 @@ datasets/
 ########################
 # ML Artifacts         #
 ########################
-*.pt
-*.pth
 *.ckpt
 *.onnx
 *.jpg
