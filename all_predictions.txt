@@ -1,0 +1,150 @@
+Image: Project Data/Fruit\Validation\Apple_Gala\Images\59.jpg | Predicted: Apple_Gala
+Image: Project Data/Fruit\Validation\Apple_Gala\Images\60.jpg | Predicted: Apple_Gala
+Image: Project Data/Fruit\Validation\Apple_Gala\Images\61.jpg | Predicted: Apple_Gala
+Image: Project Data/Fruit\Validation\Apple_Gala\Images\62.jpg | Predicted: Apple_Gala
+Image: Project Data/Fruit\Validation\Apple_Gala\Images\63.jpg | Predicted: Apple_Gala
+Image: Project Data/Fruit\Validation\Apple_Golden Delicious\Images\51.jpg | Predicted: Apple_Golden Delicious
+Image: Project Data/Fruit\Validation\Apple_Golden Delicious\Images\52.jpg | Predicted: Apple_Golden Delicious
+Image: Project Data/Fruit\Validation\Apple_Golden Delicious\Images\53.jpg | Predicted: Apple_Golden Delicious
+Image: Project Data/Fruit\Validation\Apple_Golden Delicious\Images\54.jpg | Predicted: Apple_Golden Delicious
+Image: Project Data/Fruit\Validation\Apple_Golden Delicious\Images\55.jpg | Predicted: Apple_Golden Delicious
+Image: Project Data/Fruit\Validation\Avocado\Images\66.jpg | Predicted: Avocado
+Image: Project Data/Fruit\Validation\Avocado\Images\67.jpg | Predicted: Avocado
+Image: Project Data/Fruit\Validation\Avocado\Images\68.jpg | Predicted: Avocado
+Image: Project Data/Fruit\Validation\Avocado\Images\69.jpg | Predicted: Avocado
+Image: Project Data/Fruit\Validation\Avocado\Images\70.jpg | Predicted: Avocado
+Image: Project Data/Fruit\Validation\Banana\Images\76.jpg | Predicted: Banana
+Image: Project Data/Fruit\Validation\Banana\Images\77.jpg | Predicted: Banana
+Image: Project Data/Fruit\Validation\Banana\Images\78.jpg | Predicted: Banana
+Image: Project Data/Fruit\Validation\Banana\Images\79.jpg | Predicted: Banana
+Image: Project Data/Fruit\Validation\Banana\Images\80.jpg | Predicted: Banana
+Image: Project Data/Fruit\Validation\Berry\Images\56.jpg | Predicted: Berry
+Image: Project Data/Fruit\Validation\Berry\Images\57.jpg | Predicted: Berry
+Image: Project Data/Fruit\Validation\Berry\Images\58.jpg | Predicted: Berry
+Image: Project Data/Fruit\Validation\Berry\Images\59.jpg | Predicted: Berry
+Image: Project Data/Fruit\Validation\Berry\Images\60.jpg | Predicted: Berry
+Image: Project Data/Fruit\Validation\Burmese Grape\Images\72.jpg | Predicted: Burmese Grape
+Image: Project Data/Fruit\Validation\Burmese Grape\Images\73.jpg | Predicted: Burmese Grape
+Image: Project Data/Fruit\Validation\Burmese Grape\Images\74.jpg | Predicted: Burmese Grape
+Image: Project Data/Fruit\Validation\Burmese Grape\Images\75.jpg | Predicted: Burmese Grape
+Image: Project Data/Fruit\Validation\Burmese Grape\Images\76.jpg | Predicted: Burmese Grape
+Image: Project Data/Fruit\Validation\Carambola\Images\94.jpg | Predicted: Carambola
+Image: Project Data/Fruit\Validation\Carambola\Images\95.jpg | Predicted: Carambola
+Image: Project Data/Fruit\Validation\Carambola\Images\96.jpg | Predicted: Carambola
+Image: Project Data/Fruit\Validation\Carambola\Images\97.jpg | Predicted: Carambola
+Image: Project Data/Fruit\Validation\Carambola\Images\98.jpg | Predicted: Carambola
+Image: Project Data/Fruit\Validation\Date Palm\Images\141.jpg | Predicted: Date Palm
+Image: Project Data/Fruit\Validation\Date Palm\Images\142.jpg | Predicted: Date Palm
+Image: Project Data/Fruit\Validation\Date Palm\Images\143.jpg | Predicted: Date Palm
+Image: Project Data/Fruit\Validation\Date Palm\Images\144.jpg | Predicted: Date Palm
+Image: Project Data/Fruit\Validation\Date Palm\Images\145.jpg | Predicted: Date Palm
+Image: Project Data/Fruit\Validation\Dragon\Images\90.jpg | Predicted: Dragon
+Image: Project Data/Fruit\Validation\Dragon\Images\91.jpg | Predicted: Dragon
+Image: Project Data/Fruit\Validation\Dragon\Images\92.jpg | Predicted: Dragon
+Image: Project Data/Fruit\Validation\Dragon\Images\93.jpg | Predicted: Dragon
+Image: Project Data/Fruit\Validation\Dragon\Images\94.jpg | Predicted: Dragon
+Image: Project Data/Fruit\Validation\Elephant Apple\Images\75.jpg | Predicted: Elephant Apple
+Image: Project Data/Fruit\Validation\Elephant Apple\Images\76.jpg | Predicted: Elephant Apple
+Image: Project Data/Fruit\Validation\Elephant Apple\Images\77.jpg | Predicted: Elephant Apple
+Image: Project Data/Fruit\Validation\Elephant Apple\Images\78.jpg | Predicted: Elephant Apple
+Image: Project Data/Fruit\Validation\Elephant Apple\Images\79.jpg | Predicted: Elephant Apple
+Image: Project Data/Fruit\Validation\Grape\Images\76.jpg | Predicted: Grape
+Image: Project Data/Fruit\Validation\Grape\Images\77.jpg | Predicted: Grape
+Image: Project Data/Fruit\Validation\Grape\Images\78.jpg | Predicted: Grape
+Image: Project Data/Fruit\Validation\Grape\Images\79.jpg | Predicted: Grape
+Image: Project Data/Fruit\Validation\Grape\Images\80.jpg | Predicted: Grape
+Image: Project Data/Fruit\Validation\Green Coconut\Images\31.jpg | Predicted: Green Coconut
+Image: Project Data/Fruit\Validation\Green Coconut\Images\32.jpg | Predicted: Green Coconut
+Image: Project Data/Fruit\Validation\Green Coconut\Images\33.jpg | Predicted: Green Coconut
+Image: Project Data/Fruit\Validation\Green Coconut\Images\34.jpg | Predicted: Green Coconut
+Image: Project Data/Fruit\Validation\Green Coconut\Images\35.jpg | Predicted: Green Coconut
+Image: Project Data/Fruit\Validation\Guava\Images\49.jpg | Predicted: Guava
+Image: Project Data/Fruit\Validation\Guava\Images\50.jpg | Predicted: Guava
+Image: Project Data/Fruit\Validation\Guava\Images\51.jpg | Predicted: Guava
+Image: Project Data/Fruit\Validation\Guava\Images\52.jpg | Predicted: Guava
+Image: Project Data/Fruit\Validation\Guava\Images\53.jpg | Predicted: Guava
+Image: Project Data/Fruit\Validation\Hog Plum\Images\85.jpg | Predicted: Hog Plum
+Image: Project Data/Fruit\Validation\Hog Plum\Images\86.jpg | Predicted: Hog Plum
+Image: Project Data/Fruit\Validation\Hog Plum\Images\87.jpg | Predicted: Hog Plum
+Image: Project Data/Fruit\Validation\Hog Plum\Images\88.jpg | Predicted: Hog Plum
+Image: Project Data/Fruit\Validation\Hog Plum\Images\89.jpg | Predicted: Hog Plum
+Image: Project Data/Fruit\Validation\Kiwi\Images\55.jpg | Predicted: Kiwi
+Image: Project Data/Fruit\Validation\Kiwi\Images\56.jpg | Predicted: Kiwi
+Image: Project Data/Fruit\Validation\Kiwi\Images\57.jpg | Predicted: Kiwi
+Image: Project Data/Fruit\Validation\Kiwi\Images\58.jpg | Predicted: Kiwi
+Image: Project Data/Fruit\Validation\Kiwi\Images\59.jpg | Predicted: Kiwi
+Image: Project Data/Fruit\Validation\Lichi\Images\42.jpg | Predicted: Lichi
+Image: Project Data/Fruit\Validation\Lichi\Images\43.jpg | Predicted: Lichi
+Image: Project Data/Fruit\Validation\Lichi\Images\44.jpg | Predicted: Lichi
+Image: Project Data/Fruit\Validation\Lichi\Images\45.jpg | Predicted: Lichi
+Image: Project Data/Fruit\Validation\Lichi\Images\46.jpg | Predicted: Lichi
+Image: Project Data/Fruit\Validation\Malta\Images\44.jpg | Predicted: Malta
+Image: Project Data/Fruit\Validation\Malta\Images\45.jpg | Predicted: Malta
+Image: Project Data/Fruit\Validation\Malta\Images\46.jpg | Predicted: Malta
+Image: Project Data/Fruit\Validation\Malta\Images\47.jpg | Predicted: Malta
+Image: Project Data/Fruit\Validation\Malta\Images\48.jpg | Predicted: Malta
+Image: Project Data/Fruit\Validation\Mango Golden Queen\Images\10.jpg | Predicted: Mango Golden Queen
+Image: Project Data/Fruit\Validation\Mango Golden Queen\Images\11.jpg | Predicted: Mango Golden Queen
+Image: Project Data/Fruit\Validation\Mango Golden Queen\Images\12.jpg | Predicted: Mango Golden Queen
+Image: Project Data/Fruit\Validation\Mango Golden Queen\Images\13.jpg | Predicted: Mango Golden Queen
+Image: Project Data/Fruit\Validation\Mango Golden Queen\Images\14.jpg | Predicted: Mango Golden Queen
+Image: Project Data/Fruit\Validation\Mango_Alphonso\Images\39.jpg | Predicted: Mango_Alphonso
+Image: Project Data/Fruit\Validation\Mango_Alphonso\Images\40.jpg | Predicted: Mango_Alphonso
+Image: Project Data/Fruit\Validation\Mango_Alphonso\Images\41.jpg | Predicted: Mango_Alphonso
+Image: Project Data/Fruit\Validation\Mango_Alphonso\Images\42.jpg | Predicted: Mango_Alphonso
+Image: Project Data/Fruit\Validation\Mango_Alphonso\Images\43.jpg | Predicted: Mango_Alphonso
+Image: Project Data/Fruit\Validation\Mango_Amrapali\Images\61.jpg | Predicted: Mango_Amrapali
+Image: Project Data/Fruit\Validation\Mango_Amrapali\Images\62.jpg | Predicted: Mango_Amrapali
+Image: Project Data/Fruit\Validation\Mango_Amrapali\Images\63.jpg | Predicted: Mango_Amrapali
+Image: Project Data/Fruit\Validation\Mango_Amrapali\Images\64.jpg | Predicted: Mango_Bari
+Image: Project Data/Fruit\Validation\Mango_Amrapali\Images\65.jpg | Predicted: Mango_Amrapali
+Image: Project Data/Fruit\Validation\Mango_Bari\Images\51.jpg | Predicted: Mango_Bari
+Image: Project Data/Fruit\Validation\Mango_Bari\Images\52.jpg | Predicted: Mango_Bari
+Image: Project Data/Fruit\Validation\Mango_Bari\Images\53.jpg | Predicted: Mango_Bari
+Image: Project Data/Fruit\Validation\Mango_Bari\Images\54.jpg | Predicted: Mango_Bari
+Image: Project Data/Fruit\Validation\Mango_Bari\Images\55.jpg | Predicted: Mango_Bari
+Image: Project Data/Fruit\Validation\Mango_Himsagar\Images\79.jpg | Predicted: Mango_Himsagar
+Image: Project Data/Fruit\Validation\Mango_Himsagar\Images\80.jpg | Predicted: Mango_Himsagar
+Image: Project Data/Fruit\Validation\Mango_Himsagar\Images\81.jpg | Predicted: Mango_Himsagar
+Image: Project Data/Fruit\Validation\Mango_Himsagar\Images\82.jpg | Predicted: Mango_Himsagar
+Image: Project Data/Fruit\Validation\Mango_Himsagar\Images\83.jpg | Predicted: Mango_Himsagar
+Image: Project Data/Fruit\Validation\Olive\Images\45.jpg | Predicted: Olive
+Image: Project Data/Fruit\Validation\Olive\Images\46.jpg | Predicted: Hog Plum
+Image: Project Data/Fruit\Validation\Olive\Images\47.jpg | Predicted: Olive
+Image: Project Data/Fruit\Validation\Olive\Images\48.jpg | Predicted: Olive
+Image: Project Data/Fruit\Validation\Olive\Images\49.jpg | Predicted: Olive
+Image: Project Data/Fruit\Validation\Orange\Images\77.jpg | Predicted: Orange
+Image: Project Data/Fruit\Validation\Orange\Images\78.jpg | Predicted: Orange
+Image: Project Data/Fruit\Validation\Orange\Images\79.jpg | Predicted: Orange
+Image: Project Data/Fruit\Validation\Orange\Images\80.jpg | Predicted: Orange
+Image: Project Data/Fruit\Validation\Orange\Images\81.jpg | Predicted: Orange
+Image: Project Data/Fruit\Validation\Palm\Images\53.jpg | Predicted: Palm
+Image: Project Data/Fruit\Validation\Palm\Images\54.jpg | Predicted: Palm
+Image: Project Data/Fruit\Validation\Palm\Images\55.jpg | Predicted: Palm
+Image: Project Data/Fruit\Validation\Palm\Images\56.jpg | Predicted: Palm
+Image: Project Data/Fruit\Validation\Palm\Images\57.jpg | Predicted: Palm
+Image: Project Data/Fruit\Validation\Persimmon\Images\27.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\28.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\29.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\30.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Persimmon\Images\31.jpg | Predicted: Persimmon
+Image: Project Data/Fruit\Validation\Pineapple\Images\59.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\60.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\61.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\62.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pineapple\Images\63.jpg | Predicted: Pineapple
+Image: Project Data/Fruit\Validation\Pomegranate\Images\55.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\56.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\57.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\58.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Pomegranate\Images\59.jpg | Predicted: Pomegranate
+Image: Project Data/Fruit\Validation\Watermelon\Images\36.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\37.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\38.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\39.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\Watermelon\Images\40.jpg | Predicted: Watermelon
+Image: Project Data/Fruit\Validation\White Pear\Images\35.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\36.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\37.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\38.jpg | Predicted: White Pear
+Image: Project Data/Fruit\Validation\White Pear\Images\39.jpg | Predicted: White Pear
